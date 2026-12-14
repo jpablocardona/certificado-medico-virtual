@@ -8,10 +8,13 @@ Certificados médicos ocupacionales virtuales: contratación, afiliación ARL, i
 
 Sitio 100% estático — sin frameworks, sin build step.
 
-- `index.html` — estructura y contenido
+- `index.html` — home (landing)
+- `examen-de-ingreso.html`, `afiliacion-arl.html`, `examen-periodico.html`, `examen-de-egreso.html`, `empresas.html` — páginas por servicio
+- `politica-de-privacidad.html` — política de tratamiento de datos
 - `styles.css` — estilos (tokens de diseño en `:root`)
 - `script.js` — animaciones de scroll (contador, reveal de tarjetas), sin dependencias externas
-- `assets/` — logo y favicon (SVG)
+- `analytics.js` — Google Analytics 4 y evento `generate_lead` en clics a WhatsApp; no carga nada mientras `GA_MEASUREMENT_ID` esté vacío
+- `assets/` — logo, favicon y foto del médico
 - `robots.txt` / `sitemap.xml` — SEO técnico
 
 ## Desarrollo local
@@ -24,7 +27,11 @@ python3 -m http.server 8080
 
 ## Deploy
 
-Ver `.github/workflows/deploy.yml` para el pipeline de deploy automático a GoDaddy vía FTP en cada push a `main`.
+El repo no tiene un workflow de deploy (no existe `.github/workflows/`). El archivo `CNAME` sugiere GitHub Pages con el dominio en GoDaddy como DNS; confirmar dónde se publica antes de asumir la ruta.
+
+## Analítica
+
+Para activar GA4, poner el ID de medición (formato `G-XXXXXXX`) en `GA_MEASUREMENT_ID` dentro de `analytics.js`. Cada clic en un enlace de WhatsApp envía `generate_lead` con `servicio` y `ubicacion` (tomados de los atributos `data-servicio` y `data-ubicacion` del enlace). Marcar `generate_lead` como evento clave en GA4.
 
 ## Contacto del negocio
 
