@@ -14,7 +14,7 @@ Sitio 100% estático — sin frameworks, sin build step.
 - `styles.css` — estilos (tokens de diseño en `:root`)
 - `script.js` — animaciones de scroll (contador, reveal de tarjetas), sin dependencias externas
 - `analytics.js` — Google Analytics 4 y evento `generate_lead` en clics a WhatsApp; no carga nada mientras `GA_MEASUREMENT_ID` esté vacío
-- `assets/` — logo, favicon y foto del médico
+- `assets/` — logo, favicon e imagen para redes (OG)
 - `robots.txt` / `sitemap.xml` — SEO técnico
 
 ## Desarrollo local
