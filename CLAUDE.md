@@ -16,7 +16,7 @@ Reemplaza un sitio previo hecho en GoDaddy Website Builder (no exportable). Este
 
 - `index.html` — home (landing)
 - Páginas por servicio: `examen-de-ingreso.html`, `afiliacion-arl.html`, `examen-periodico.html`, `examen-de-egreso.html`, `empresas.html`. Comparten header, footer y botón flotante con la home; si cambias esos bloques en la home, cámbialos también aquí.
-- `analytics.js` — GA4 + evento `generate_lead` en clics a `wa.me`. Vacío (`GA_MEASUREMENT_ID = ""`) no carga nada. Cada enlace de WhatsApp lleva `data-servicio` y `data-ubicacion`; mantenlos al agregar CTAs.
+- `analytics.js` — GA4 + evento `generate_lead` en clics a `wa.me`. ID activo: `G-D2N0VT0G86`; si se deja vacío no carga nada. Cada enlace de WhatsApp lleva `data-servicio` y `data-ubicacion`; mantenlos al agregar CTAs.
 - `styles.css` — todos los estilos, tokens de diseño en `:root`
 - `script.js` — vanilla JS, solo para animaciones de scroll (IntersectionObserver). Sin librerías externas.
 - `assets/logo.svg`, `assets/favicon.svg` — logo propio

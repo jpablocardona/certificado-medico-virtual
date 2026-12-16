@@ -31,7 +31,7 @@ El repo no tiene un workflow de deploy (no existe `.github/workflows/`). El arch
 
 ## Analítica
 
-Para activar GA4, poner el ID de medición (formato `G-XXXXXXX`) en `GA_MEASUREMENT_ID` dentro de `analytics.js`. Cada clic en un enlace de WhatsApp envía `generate_lead` con `servicio` y `ubicacion` (tomados de los atributos `data-servicio` y `data-ubicacion` del enlace). Marcar `generate_lead` como evento clave en GA4.
+GA4 está activo con el ID de medición `G-D2N0VT0G86` (cuenta "Certificado Médico Virtual", propiedad certificadomedicovirtual.com), definido en `GA_MEASUREMENT_ID` dentro de `analytics.js`. Cada clic en un enlace de WhatsApp envía `generate_lead` con `servicio` y `ubicacion` (tomados de los atributos `data-servicio` y `data-ubicacion` del enlace). Marcar `generate_lead` como evento clave en GA4.
 
 ## Contacto del negocio
 

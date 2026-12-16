@@ -2,7 +2,7 @@
 //
 // Para activar la medición, pega aquí el ID de medición de GA4 (formato G-XXXXXXXXXX).
 // Mientras esté vacío, este archivo no carga nada ni envía datos.
-var GA_MEASUREMENT_ID = "";
+var GA_MEASUREMENT_ID = "G-D2N0VT0G86";
 
 (function () {
   if (!GA_MEASUREMENT_ID) return;
