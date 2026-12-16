@@ -870,3 +870,79 @@ a{color:inherit;}
   flex-wrap:wrap;
 }
 .footer-inner a{text-decoration:none; color:var(--gold);}
+
+/* ===== Enlace "Ver más" en tarjetas de servicio ===== */
+.service-link{
+  display:inline-block;
+  margin-top:12px;
+  font-weight:600;
+  font-size:.92rem;
+  color:var(--gold-text);
+  text-decoration:none;
+}
+.service-link:hover{text-decoration:underline;}
+
+/* ===== Páginas de servicio ===== */
+.page-hero{padding:64px 0 32px;}
+.page-hero h1{
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:clamp(1.9rem, 3.6vw, 2.6rem);
+  line-height:1.15;
+  color:var(--forest);
+  margin:0 0 16px;
+  max-width:24ch;
+}
+.page-hero .hero-sub{max-width:62ch;}
+.breadcrumb{font-size:.85rem;color:var(--muted);margin:0 0 18px;}
+.breadcrumb a{color:var(--gold-text);text-decoration:none;}
+.breadcrumb a:hover{text-decoration:underline;}
+.article{padding:8px 0 72px;}
+.article-body{max-width:760px;font-size:1rem;line-height:1.7;}
+.article-body h2{
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:1.45rem;
+  color:var(--forest);
+  margin:40px 0 12px;
+}
+.article-body ul{padding-left:1.2em;margin:0 0 16px;}
+.article-body li{margin-bottom:6px;}
+.article-body a{color:var(--gold-text);}
+.article-cta{
+  margin:40px 0;
+  padding:28px 24px;
+  background:var(--forest);
+  color:var(--bone);
+  border-radius:var(--radius);
+}
+.article-cta p{margin:0 0 16px;}
+.article-note{font-size:.88rem;color:var(--muted);}
+.related{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;}
+.related a{
+  padding:8px 14px;
+  border:1px solid rgba(11,61,58,0.15);
+  border-radius:999px;
+  background:var(--white);
+  color:var(--forest);
+  text-decoration:none;
+  font-size:.9rem;
+}
+
+/* Botón dentro del bloque oscuro de las páginas de servicio: dorado con texto verde (contraste 5,2:1) */
+.article-body .article-cta .btn{
+  background:var(--gold);
+  color:var(--forest);
+  border-color:var(--gold);
+  text-decoration:none;
+  box-shadow:0 4px 14px rgba(0,0,0,.18);
+}
+.article-body .article-cta .btn:hover{
+  background:var(--bone);
+  border-color:var(--bone);
+  color:var(--forest);
+}
+.article-body .article-cta .btn:focus-visible{
+  outline:3px solid var(--bone);
+  outline-offset:3px;
+}

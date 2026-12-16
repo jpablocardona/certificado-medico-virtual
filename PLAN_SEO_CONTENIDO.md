@@ -1,6 +1,11 @@
 # Plan SEO + Contenido LinkedIn — Certificado Médico Virtual
-**Dr. Felipe Mejía · Manizales, Colombia · actualizado 2026-07-04**
-_Última revisión de estado: 2026-07-04 — retirado el servicio Au Pair; el sitio es exclusivamente de certificados médicos ocupacionales_
+**Dr. Felipe Mejía · Manizales, Colombia · actualizado 2026-12-16**
+_Última revisión de estado: 2026-12-16 — páginas por servicio y GA4 publicados; sin fotos de Felipe ni información de pagos en el sitio_
+
+### Decisiones de Felipe (dic 2026)
+
+- **Sin fotos de él** en el sitio, el Perfil de Empresa ni las publicaciones, por ahora.
+- **Sin información de quién paga ni de precios/pagos** en el sitio: quien lo contacta paga el examen directamente y él da los datos de pago por WhatsApp.
 
 ---
 
@@ -14,17 +19,18 @@ _Última revisión de estado: 2026-07-04 — retirado el servicio Au Pair; el si
 | H1 optimizado | ✅ |
 | Meta description con CTA | ✅ |
 | JSON-LD MedicalBusiness | ✅ |
-| JSON-LD FAQPage | ✅ |
+| JSON-LD FAQPage | ✅ (en cada página de servicio) |
 | Canonical tag | ✅ |
 | OG image 1200×630 | ✅ |
 | Twitter Card | ✅ |
 | Sitemap con lastmod | ✅ |
 | HTTPS / SSL | ✅ |
 | Mobile navigation | ✅ |
-| Google Business Profile | ⏳ Creado 2026-07-02 — en verificación (hasta 5 días) |
+| Google Business Profile | ✅ Verificado — jul a dic 2026: 348 vistas, 1 interacción, sin reseñas |
 | Google Search Console | ✅ Verificado — sitemap enviado, indexación solicitada |
 | Home indexada en Google | ✅ Confirmado 2026-07-02 |
-| Páginas de servicio adicionales | ⬜ Pendiente |
+| Páginas de servicio adicionales | ✅ Publicadas dic 2026 (ingreso, ARL, periódico, egreso, empresas) |
+| Google Analytics 4 | ✅ `G-D2N0VT0G86`, evento `generate_lead` en clics a WhatsApp |
 | Link building local | ⬜ Pendiente |
 
 ---
@@ -49,13 +55,14 @@ _Última revisión de estado: 2026-07-04 — retirado el servicio Au Pair; el si
 - Horarios: Lun–Vie 8:00–5:30 p.m. / Sáb 8:00 a.m.–1:00 p.m.
 - Teléfono: 312 208 6535
 - Web: certificadomedicovirtual.com
-- Foto: OG image del sitio (1200×630)
+- Foto: OG image del sitio (1200×630), sin foto de Felipe
 - Descripción: *Exámenes médicos ocupacionales virtuales en Manizales. Certificados para contrato, ARL, ingreso, egreso y exámenes periódicos. Documento el mismo día. 15 años de experiencia.*
 
 **Pendiente:**
-- [ ] Verificación del perfil (hasta 5 días hábiles — Google enviará código)
-- [ ] Una vez verificado: solicitar reseña a Carolina R. y a Andrés M. con link directo al perfil
-- [ ] Actualizar `aggregateRating.reviewCount` en JSON-LD de `index.html` cuando se agreguen reseñas nuevas
+- [x] Verificación del perfil
+- [ ] Solicitar reseña a Carolina R. y a Andrés M. (y a cada paciente nuevo) con el vínculo "Solicita opiniones" del perfil — es lo que más falta: la ficha tiene vistas pero casi ninguna interacción
+- [ ] Fotos del perfil: solo logo e imágenes de marca, **sin fotos de Felipe**
+- Las reseñas viven en el Perfil de Empresa; no se agregan `aggregateRating` ni `review` al JSON-LD del sitio (Google no las muestra para reseñas propias de negocios locales)
 
 **Impacto:** Aparece en el mapa de Google antes que cualquier resultado web.
 
@@ -67,10 +74,11 @@ Cada página sigue la misma estructura: keyword en title + H1, contenido 500–7
 
 | Prioridad | Página | Keyword objetivo | Competencia estimada |
 |---|---|---|---|
-| 🔴 1 | `/examen-medico-ocupacional` | examen médico ocupacional virtual Colombia | Baja |
-| 🔴 2 | `/certificado-ingreso-contrato` | certificado médico para contrato de trabajo | Muy baja |
-| 🟡 3 | `/afiliacion-arl` | examen médico afiliación ARL virtual | Muy baja |
-| 🟡 4 | `/examen-periodico` | examen médico periódico ocupacional virtual | Baja |
+| ✅ | `/examen-de-ingreso` | certificado médico para contrato de trabajo | Muy baja |
+| ✅ | `/afiliacion-arl` | examen médico afiliación ARL virtual | Muy baja |
+| ✅ | `/examen-periodico` | examen médico periódico ocupacional virtual | Baja |
+| ✅ | `/examen-de-egreso` | examen de egreso virtual | Baja |
+| ✅ | `/empresas` | exámenes ocupacionales para empresas | Baja |
 | 🟢 5 | `/profesiograma` | profesiograma médico Colombia | Baja |
 | 🟢 6 | `/telemedicina-ocupacional` | telemedicina medicina ocupacional Colombia | Media |
 
@@ -136,7 +144,7 @@ Meta a 3 meses: aparecer en top 10 para "examen médico ocupacional virtual Mani
 ### Calendario — 12 semanas (3 meses)
 
 #### Semana 1 — Presentación
-**Formato:** Texto + foto de perfil profesional
+**Formato:** Texto + imagen de marca (sin foto de Felipe por ahora)
 
 > Llevo 15 años emitiendo certificados médicos ocupacionales. Hace unos meses tomé una decisión: hacerlo 100% virtual.
 >

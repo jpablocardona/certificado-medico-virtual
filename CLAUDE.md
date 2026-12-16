@@ -14,12 +14,14 @@ Reemplaza un sitio previo hecho en GoDaddy Website Builder (no exportable). Este
 
 100% estático. Sin build step, sin framework, sin dependencias npm.
 
-- `index.html` — todo el contenido, una sola página (landing)
+- `index.html` — home (landing)
+- Páginas por servicio: `examen-de-ingreso.html`, `afiliacion-arl.html`, `examen-periodico.html`, `examen-de-egreso.html`, `empresas.html`. Comparten header, footer y botón flotante con la home; si cambias esos bloques en la home, cámbialos también aquí.
+- `analytics.js` — GA4 + evento `generate_lead` en clics a `wa.me`. ID activo: `G-D2N0VT0G86`; si se deja vacío no carga nada. Cada enlace de WhatsApp lleva `data-servicio` y `data-ubicacion`; mantenlos al agregar CTAs.
 - `styles.css` — todos los estilos, tokens de diseño en `:root`
 - `script.js` — vanilla JS, solo para animaciones de scroll (IntersectionObserver). Sin librerías externas.
 - `assets/logo.svg`, `assets/favicon.svg` — logo propio
 - `robots.txt`, `sitemap.xml` — SEO técnico
-- JSON-LD embebido en `index.html` (`MedicalBusiness` schema) — no lo borres sin razón, ayuda al posicionamiento local en Google
+- JSON-LD embebido en `index.html` (`MedicalBusiness` con `founder` Person) y en cada página de servicio (`BreadcrumbList` + `FAQPage`) — no lo borres sin razón, ayuda al posicionamiento local en Google
 
 ## Decisiones de diseño (no revertir sin razón)
 
@@ -40,13 +42,14 @@ Estas restricciones vienen de decisiones explícitas del cliente, no las reviert
 
 ## SEO
 
-- JSON-LD `MedicalBusiness` incluye `aggregateRating` y `review` — si se agregan testimonios reales nuevos, actualizar `reviewCount` para que sea preciso (Google penaliza conteos no verificables).
-- `sitemap.xml` solo tiene la home — si se agregan más páginas, actualizarlo.
+- No agregar `aggregateRating` ni `review` al JSON-LD: Google no muestra reseñas propias publicadas por el mismo negocio local y puede tratarlas como marcado engañoso. Las reseñas van en el Perfil de Empresa de Google.
+- `sitemap.xml` lista la home, las páginas de servicio y la política de privacidad — si se agregan páginas, actualizarlo.
+- Cada CTA de WhatsApp lleva un mensaje precargado distinto según la página, para saber de dónde llega cada contacto.
 - Meta description y OG tags ya están optimizados en el `<head>` — no lo dupliques ni generes tags conflictivos.
 
 ## Deploy
 
-Pendiente de definir el pipeline final. Contexto: el dominio está en GoDaddy; se evaluó GitHub Actions con deploy por FTP/SFTP a GoDaddy hosting, o alternativamente GitHub Pages con GoDaddy solo como DNS. Verificar con el cliente si el plan de GoDaddy tiene acceso FTP/cPanel antes de asumir la ruta.
+Pendiente de definir el pipeline final. No hay workflow en el repo; el archivo `CNAME` sugiere GitHub Pages. Contexto: el dominio está en GoDaddy; se evaluó GitHub Actions con deploy por FTP/SFTP a GoDaddy hosting, o alternativamente GitHub Pages con GoDaddy solo como DNS. Verificar con el cliente si el plan de GoDaddy tiene acceso FTP/cPanel antes de asumir la ruta.
 
 ## Cómo probar localmente
 

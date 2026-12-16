@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll): archivos del repo que no se publican en el sitio.
+# Son documentos internos (contexto, plan, reglas del cliente) o configuración
+# que no aplica en GitHub Pages.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - PLAN_SEO_CONTENIDO.md
+  - .htaccess
+  - .claude
