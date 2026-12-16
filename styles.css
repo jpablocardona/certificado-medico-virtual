@@ -946,3 +946,26 @@ a{color:inherit;}
   outline:3px solid var(--bone);
   outline-offset:3px;
 }
+
+/* ===== El médico (portada) y credenciales (portada y página del médico) ===== */
+.doctor{padding:70px 0;background:var(--white);}
+.credentials{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin:0 0 20px;
+}
+.credentials div{
+  background:var(--bone);
+  border-left:3px solid var(--gold);
+  border-radius:0 8px 8px 0;
+  padding:12px 16px;
+}
+.credentials dt{font-size:.8rem;color:var(--muted);margin:0 0 4px;}
+.credentials dd{margin:0;font-weight:600;color:var(--forest);}
+.article-body .credentials div{background:var(--white);}
+.doctor-links{margin:0;font-size:.95rem;}
+.doctor-links a{color:var(--gold-text);}
+@media (max-width: 600px){
+  .credentials{grid-template-columns:1fr;}
+}
